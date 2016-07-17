@@ -4,7 +4,7 @@
 ## So are there plans to make do this?
 **Yes, there are!** It's most probably going to happen.
 ## So why don't do it now?
-Well, **I actually have no time to maintain this element and it lacks some features** as described here. I'll probably do this after getting sure that stable version 1.0 of Your Timetable is really stable.  
+Well, **I actually have no time to maintain this element and it lacks some features** as described [here](#to-do-before-publishing). I'll probably do this after getting sure that stable version 1.0 of Your Timetable is really stable.  
 
 ~_Wiktor Olejniczak (Witus13)_
 
